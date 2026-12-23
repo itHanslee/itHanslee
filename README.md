@@ -25,7 +25,7 @@ Mi enfoque principal es el backend con **Java Spring Boot**, acompañado de **An
 No vengo solo del código: trabajé en soporte e infraestructura, así que entiendo lo que pasa cuando un sistema llega a usuarios reales, cuando la red falla y cuando alguien necesita una solución ya.
 
 - 🔭 Trabajando en: **DELTA** e **IT Assistant**
-- 🌱 Aprendiendo recientemente: PL/SQL, Supabase, OSPF, ACL y NAT
+- 🌱 Conocimientos recientemente: PL/SQL, Supabase, OSPF, ACL y NAT
 - 🔐 Me apasionan la automatización y la ciberseguridad
 - 🤝 Me gusta trabajar en equipo, liderar conversaciones técnicas y explicar con claridad
 
